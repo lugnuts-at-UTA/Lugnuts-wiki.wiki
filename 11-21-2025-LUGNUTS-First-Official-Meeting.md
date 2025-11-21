@@ -1,3 +1,4 @@
+
 # Lugnuts First Official Meeting
 
 ## Topics of discussion 
@@ -49,3 +50,6 @@ There's currently only one established LnOS which is the Arch Edition. We'll cop
 
 ### Other notes
 - Have Lugnuts be the place where people can ask Linux questions at UTA !
+
+
+![IMG_0659](https://github.com/user-attachments/assets/878839c0-3e41-4216-bef0-5d43e11b8dce)
