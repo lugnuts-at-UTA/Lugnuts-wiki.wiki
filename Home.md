@@ -10,6 +10,6 @@
 
 <table align="center">
 <td>
-<img width="512" height="512" alt="tux_color" src="https://github.com/user-attachments/assets/b27185ab-36c9-41dd-8d39-049f1c434fe7" />
+<img width="auto" height="auto" alt="tux_color" src="https://github.com/user-attachments/assets/b27185ab-36c9-41dd-8d39-049f1c434fe7" />
 </td>
 </table>
